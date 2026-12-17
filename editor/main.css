@@ -1,0 +1,57 @@
+body {
+	color: white;
+	background-color: #427ef5;
+	margin: 0px;
+	font-family: system-ui, sans-serif;
+	overflow-x: hidden;
+}
+.menuBar {
+	width: 100vw;
+	height: 40px;
+	background-color: #424ef5;
+	display: flex;
+}
+.menuBarButton {
+	color: white;
+	height: 100%;
+	background-color: #424ef5;
+	border: none;
+	font-size: 20px;
+}
+.menuBarButton:hover {
+	background-color: #000000;
+}
+.menuBarDropdownContent {
+	position: absolute;
+	display: none;
+	flex-direction: column;
+}
+
+.ItemContainer {
+	display: flex;
+	justify-content: center;
+	background-color: #0000ff;
+	margin: 10px;
+	padding: 10px;
+}
+
+.itemPropertiesContainer {
+	display: flex;
+	flex-direction: column;
+}
+
+.itemActionsContainer {
+	flex-direction: column;
+}
+
+.popoverButton {
+	background-color: #0000ff;
+	color: #ffffff;
+	border-style: solid;
+	border-radius: 5px;
+	margin: 3px;
+}
+
+.popoverButton:hover {
+	background-color: #000000;
+}
